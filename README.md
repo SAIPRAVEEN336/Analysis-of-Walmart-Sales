@@ -1,1 +1,1 @@
-# Analysis-of-Walmart-Sales
+# Walmart-sql-python-project
